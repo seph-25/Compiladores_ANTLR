@@ -6,7 +6,7 @@
         <PerGrammarGenerationSettings>
           <option name="fileName" value="$PROJECT_DIR$/AlphaCompiler.g4" />
           <option name="autoGen" value="true" />
-          <option name="outputDir" value="C:\Users\o_viq\IdeaProjects\Compi_II2026_G51_AlphaCompiler\src" />
+          <option name="outputDir" value="\src" />
           <option name="libDir" value="" />
           <option name="encoding" value="" />
           <option name="pkg" value="syntaxchecker.generated" />
@@ -17,7 +17,7 @@
       </list>
     </option>
   </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_19" default="true" project-jdk-name="22" project-jdk-type="JavaSDK">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="22" project-jdk-type="JavaSDK">
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>

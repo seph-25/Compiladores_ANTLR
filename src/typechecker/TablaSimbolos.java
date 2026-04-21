@@ -67,6 +67,12 @@ public class TablaSimbolos {
         tabla.addFirst(i);
     }
 
+    public void insertar(Token id, int tipo,boolean isConstant, ParserRuleContext d)
+    {
+        Ident i = new VarIdent(id,tipo,isConstant,d);
+        tabla.addFirst(i);
+    }
+
     public void insertar(Token id, int tipo,int nivel, ParserRuleContext d)
     {
         Ident i = new VarIdent(id,tipo, nivel,false,d);
